@@ -1,0 +1,2675 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="どうぶつレストラン">
+  <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+  <link rel="icon" type="image/png" href="data:image/png;base64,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">
+  <title>index</title>
+  <style>
+    :root {
+      --bg-top: #fff3cd;
+      --bg-bottom: #ffe099;
+      --awning-a: #ff6b6b;
+      --awning-b: #fff8f0;
+      --accent-red: #ff5e5b;
+      --accent-orange: #ff9f1c;
+      --accent-green: #2ec4b6;
+      --wood-light: #e6a15c;
+      --wood-dark: #c87d32;
+      --wood-border: #9e5a16;
+      --text-dark: #4a3525;
+      --card-bg: #ffffff;
+    }
+
+    body[data-theme="berry"] {
+      --bg-top: #ffe5ec;
+      --bg-bottom: #ffc2d1;
+      --awning-a: #ff4d6d;
+      --awning-b: #fff0f3;
+      --wood-light: #f48fb1;
+      --wood-dark: #d81b60;
+      --wood-border: #880e4f;
+    }
+
+    body[data-theme="night"] {
+      --bg-top: #1d2d50;
+      --bg-bottom: #133b5c;
+      --awning-a: #f0a500;
+      --awning-b: #fcf8ec;
+      --wood-light: #5c6bc0;
+      --wood-dark: #3949ab;
+      --wood-border: #1a237e;
+    }
+
+    body[data-theme="rainbow"] {
+      --bg-top: #e0fbfc;
+      --bg-bottom: #fde2e4;
+      --awning-a: #7209b7;
+      --awning-b: #f8f9fa;
+      --wood-light: #4cc9f0;
+      --wood-dark: #4361ee;
+      --wood-border: #3a0ca3;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      touch-action: none;
+      font-family: "Hiragino Maru Gothic ProN", "Rounded Mplus 1c", "BIZ UDPGothic", "Yu Gothic", sans-serif;
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+      color: var(--text-dark);
+      position: fixed;
+      inset: 0;
+      transition: background 0.4s ease;
+    }
+
+    /* Decorative background awning & wallpaper pattern */
+    .bg-decor {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image:
+        radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.4) 0, rgba(255, 255, 255, 0.4) 14px, transparent 15px),
+        radial-gradient(circle at 80% 60%, rgba(255, 255, 255, 0.3) 0, rgba(255, 255, 255, 0.3) 18px, transparent 19px);
+      background-size: 90px 90px;
+    }
+
+    .awning {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 14px;
+      background: repeating-linear-gradient(
+        90deg,
+        var(--awning-a) 0px,
+        var(--awning-a) 36px,
+        var(--awning-b) 36px,
+        var(--awning-b) 72px
+      );
+      border-bottom: 3px solid rgba(0, 0, 0, 0.14);
+      border-radius: 0 0 10px 10px;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    /* Main game container */
+    .app-container {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 12px 8px;
+      gap: 4px;
+    }
+
+    /* Top bar: Score, Title, Controls */
+    .top-bar {
+      width: 100%;
+      max-width: 1240px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      z-index: 25;
+      flex-shrink: 0;
+      flex-wrap: nowrap;
+    }
+
+    .status-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .brand-icon {
+      width: 34px;
+      height: 34px;
+      background: var(--accent-red);
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      color: #ffffff;
+      box-shadow: 0 3px 0 rgba(201, 59, 56, 0.3);
+      flex: none;
+    }
+
+    .brand-icon svg {
+      width: 20px;
+      height: 20px;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+    }
+
+    .score-pill {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      background: #ffffff;
+      border: 3px solid #ffd166;
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-weight: 800;
+      font-size: clamp(12px, 1.6vw, 16px);
+      box-shadow: 0 3px 0 rgba(212, 148, 28, 0.28);
+      white-space: nowrap;
+    }
+
+    .rank-badge {
+      background: linear-gradient(135deg, #fff3b0, #ffd166);
+      border: 2px solid #f4a261;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: clamp(11px, 1.35vw, 14px);
+      font-weight: 900;
+      color: #6b3e08;
+      white-space: nowrap;
+    }
+
+    .score-star {
+      font-size: clamp(15px, 2vw, 20px);
+      display: inline-block;
+      transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .score-star.bump {
+      transform: scale(1.45) rotate(18deg);
+    }
+
+    .title-badge {
+      position: relative;
+      overflow: hidden;
+      background: #ffffff;
+      border: 3px solid #ffb5a7;
+      border-radius: 999px;
+      padding: 5px 18px;
+      font-weight: 900;
+      font-size: clamp(14px, 1.9vw, 20px);
+      color: #d62828;
+      box-shadow: 0 3px 0 rgba(214, 40, 40, 0.15);
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      transition: transform 0.15s ease;
+      text-align: center;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .title-badge > *:not(.hold-progress) {
+      position: relative;
+      z-index: 1;
+    }
+
+    .title-badge:active {
+      transform: scale(0.96);
+    }
+
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .icon-btn {
+      position: relative;
+      overflow: hidden;
+      background: #ffffff;
+      border: 3px solid #ffd166;
+      border-radius: 999px;
+      padding: 5px 11px;
+      font-size: clamp(11px, 1.4vw, 15px);
+      font-weight: 800;
+      color: var(--text-dark);
+      box-shadow: 0 3px 0 rgba(212, 148, 28, 0.25);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      transition: transform 0.12s ease;
+      white-space: nowrap;
+    }
+
+    .icon-btn.book-btn {
+      background: #fff0f3;
+      border-color: #ff758f;
+      color: #c9184a;
+    }
+
+    .icon-btn.save-btn {
+      background: #e0fbfc;
+      border-color: #4cc9f0;
+      color: #0077b6;
+    }
+
+    .icon-btn.fs-btn {
+      background: #eefbf0;
+      border-color: #52b788;
+      color: #1b4332;
+    }
+
+    /* Long-press 2s progress fill bar inside hold button */
+    .hold-progress {
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 0%;
+      background: rgba(255, 94, 91, 0.35);
+      pointer-events: none;
+      transition: none;
+      z-index: 0;
+    }
+
+    .icon-btn > *:not(.hold-progress) {
+      position: relative;
+      z-index: 1;
+    }
+
+    .icon-btn:active {
+      transform: translateY(2px);
+      box-shadow: 0 1px 0 rgba(212, 148, 28, 0.25);
+    }
+
+    /* Left-side Animal Friends Dock (Does not steal vertical space from center!) */
+    .animal-side-dock {
+      position: absolute;
+      left: 14px;
+      top: 62px;
+      background: rgba(255, 255, 255, 0.86);
+      border: 3px solid rgba(255, 180, 100, 0.65);
+      border-radius: 22px;
+      padding: 8px 8px 10px;
+      box-shadow: 0 6px 16px rgba(140, 80, 10, 0.12);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      z-index: 15;
+    }
+
+    .animal-dock-label {
+      font-size: 11px;
+      font-weight: 900;
+      color: #9e5a16;
+      letter-spacing: 0.03em;
+      white-space: nowrap;
+    }
+
+    .animal-selector {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 7px;
+      overflow: visible;
+    }
+
+    .animal-tab {
+      position: relative;
+      width: clamp(36px, 4.2vw, 44px);
+      height: clamp(36px, 4.2vw, 44px);
+      border-radius: 50%;
+      border: 2.5px solid transparent;
+      background: #ffffff;
+      font-size: clamp(20px, 2.5vw, 25px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+      transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .animal-tab.active {
+      border-color: #ff5e5b;
+      background: #fff0f0;
+      transform: scale(1.1);
+      box-shadow: 0 3px 8px rgba(255, 94, 91, 0.35);
+    }
+
+    .animal-tab::after {
+      content: attr(data-lv);
+      position: absolute;
+      bottom: -3px;
+      right: -3px;
+      background: #ff9f1c;
+      color: #fff;
+      font-size: 9px;
+      font-weight: 900;
+      border-radius: 999px;
+      padding: 0 4px;
+      border: 1.5px solid #fff;
+      line-height: 1.2;
+    }
+
+    /* Responsive fallback for very narrow screens */
+    @media (max-width: 680px) {
+      .animal-side-dock {
+        position: static;
+        flex-direction: row;
+        padding: 4px 10px;
+        border-radius: 999px;
+      }
+      .animal-dock-label {
+        display: none;
+      }
+      .animal-selector {
+        display: flex;
+        gap: 5px;
+      }
+    }
+
+    /* Animal Area (Upper Center Section - Now much larger!) */
+    .animal-stage {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      flex: 1 1 35%;
+      width: 100%;
+      max-width: 820px;
+      min-height: 120px;
+      z-index: 10;
+    }
+
+    .animal-wrapper {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Speech bubble + Craving Order + Hint button */
+    .speech-bubble {
+      position: absolute;
+      left: calc(100% + 12px);
+      top: 8px;
+      background: #ffffff;
+      border: 3px solid #ffb703;
+      border-radius: 20px;
+      padding: 7px 14px;
+      font-weight: 800;
+      font-size: clamp(12px, 1.6vw, 16px);
+      white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+      z-index: 6;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+    }
+
+    .speech-bubble::before {
+      content: "";
+      position: absolute;
+      left: -12px;
+      top: 50%;
+      transform: translateY(-50%);
+      border-width: 8px 12px 8px 0;
+      border-style: solid;
+      border-color: transparent #ffb703 transparent transparent;
+    }
+
+    .craving-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hint-mini-btn {
+      background: #fff3b0;
+      border: 2px solid #ff9f1c;
+      border-radius: 999px;
+      padding: 2px 9px;
+      font-size: clamp(10px, 1.35vw, 13px);
+      font-weight: 900;
+      color: #9e5a16;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+    }
+
+    .hint-mini-btn:active {
+      transform: scale(0.94);
+    }
+
+    @media (max-width: 720px) {
+      .speech-bubble {
+        left: 50%;
+        top: -44px;
+        transform: translateX(-50%);
+        align-items: center;
+      }
+      .speech-bubble::before {
+        left: 50%;
+        top: 100%;
+        transform: translateX(-50%);
+        border-width: 7px 7px 0 7px;
+        border-color: #ffb703 transparent transparent transparent;
+      }
+    }
+
+    /* Animal Character Avatar & Mouth Target - Larger! */
+    .animal-character {
+      position: relative;
+      width: clamp(108px, 18.5vh, 156px);
+      height: clamp(108px, 18.5vh, 156px);
+      border-radius: 50%;
+      background: radial-gradient(circle at 50% 40%, #ffffff 0%, #fff5e4 75%, #ffe2b8 100%);
+      border: 5px solid #ffffff;
+      box-shadow: 0 10px 22px rgba(160, 100, 30, 0.18);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease;
+    }
+
+    .animal-emoji {
+      font-size: clamp(66px, 12vh, 102px);
+      line-height: 1;
+      transition: transform 0.25s ease;
+      filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));
+    }
+
+    /* Mouth indicator overlay when dragging food */
+    .mouth-zone {
+      position: absolute;
+      bottom: 14%;
+      left: 50%;
+      transform: translateX(-50%) scale(0);
+      width: 56px;
+      height: 42px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 82, 82, 0.9) 0%, rgba(255, 82, 82, 0.25) 70%, transparent 100%);
+      border: 3px dashed #ff4d6d;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      opacity: 0;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+      pointer-events: none;
+    }
+
+    .animal-character.expecting {
+      transform: scale(1.08);
+      box-shadow: 0 0 0 8px rgba(255, 107, 107, 0.25), 0 12px 26px rgba(160, 100, 30, 0.24);
+    }
+
+    .animal-character.expecting .mouth-zone {
+      transform: translateX(-50%) scale(1);
+      opacity: 1;
+      animation: pulseMouth 0.7s infinite alternate ease-in-out;
+    }
+
+    .animal-character.mouth-near {
+      transform: scale(1.16);
+      box-shadow: 0 0 0 12px rgba(255, 77, 109, 0.45), 0 12px 26px rgba(255, 77, 109, 0.35);
+    }
+
+    .animal-character.chewing {
+      animation: chewBounce 0.32s 4 ease-in-out;
+    }
+
+    .animal-character.happy {
+      animation: happyJump 0.55s 3 cubic-bezier(0.28, 0.84, 0.42, 1);
+    }
+
+    /* Tablecloth ridge under animal */
+    .animal-table {
+      width: clamp(190px, 34vw, 290px);
+      height: 15px;
+      background: linear-gradient(90deg, #ff9f1c, #ffbf69, #ff9f1c);
+      border-radius: 999px;
+      margin-top: -7px;
+      box-shadow: 0 4px 0 #d67f00;
+      z-index: 2;
+    }
+
+    /* Cooking Stage (Middle Section - Larger Pot & Slots!) */
+    .cooking-stage {
+      position: relative;
+      flex: 1 1 36%;
+      width: 100%;
+      max-width: 760px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 135px;
+    }
+
+    /* Ingredient slots indicator (1/3, 2/3, 3/3) - tappable to remove! */
+    .pot-slots {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 4px;
+      z-index: 5;
+    }
+
+    .slot-circle {
+      position: relative;
+      width: clamp(38px, 5.8vh, 52px);
+      height: clamp(38px, 5.8vh, 52px);
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.85);
+      border: 3px dashed #e09f3e;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: clamp(22px, 3.4vh, 30px);
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.2s ease, border 0.2s ease;
+      box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.06);
+      cursor: pointer;
+    }
+
+    .slot-circle.filled {
+      background: #ffffff;
+      border: 3px solid #ff9f1c;
+      transform: scale(1.06);
+      box-shadow: 0 3px 6px rgba(255, 159, 28, 0.25);
+    }
+
+    .slot-circle.filled::after {
+      content: "×";
+      position: absolute;
+      top: -5px;
+      right: -5px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #ff5e5b;
+      color: #fff;
+      font-size: 10px;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1.5px solid #fff;
+    }
+
+    /* Pot Interactive Area - Larger! */
+    .pot-container {
+      position: relative;
+      width: clamp(124px, 20vh, 175px);
+      height: clamp(110px, 17.5vh, 154px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .pot-svg-wrap {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+      filter: drop-shadow(0 8px 12px rgba(120, 70, 20, 0.22));
+    }
+
+    .pot-container.fever-mode .pot-svg-wrap {
+      filter: drop-shadow(0 0 16px rgba(255, 215, 0, 0.9)) drop-shadow(0 6px 12px rgba(120, 70, 20, 0.25));
+    }
+
+    .pot-container.hit-bounce .pot-svg-wrap {
+      animation: potReceive 0.35s ease;
+    }
+
+    .pot-container.ready-to-cook .pot-svg-wrap {
+      animation: potShake 0.42s infinite ease-in-out;
+    }
+
+    /* Fever badge placed to the RIGHT of the pot so it NEVER overlaps the 3 ingredient slots above! */
+    .fever-banner {
+      position: absolute;
+      left: calc(100% + 10px);
+      top: 40%;
+      background: linear-gradient(135deg, #ff9f1c, #ffbe0b, #fb5607);
+      color: #fff;
+      font-size: clamp(11px, 1.4vw, 14px);
+      font-weight: 900;
+      padding: 6px 12px;
+      border-radius: 16px;
+      border: 2.5px solid #fff;
+      box-shadow: 0 4px 10px rgba(251, 86, 7, 0.4);
+      display: none;
+      z-index: 9;
+      white-space: nowrap;
+      pointer-events: none;
+    }
+
+    .pot-container.fever-mode .fever-banner {
+      display: block;
+      animation: hintPulse 0.6s infinite alternate;
+    }
+
+    /* Prompt badge on pot or dish */
+    .action-hint {
+      position: absolute;
+      bottom: -10px;
+      background: #ff5e5b;
+      color: #ffffff;
+      font-weight: 900;
+      font-size: clamp(11px, 1.55vw, 15px);
+      padding: 4px 15px;
+      border-radius: 999px;
+      border: 2.5px solid #ffffff;
+      box-shadow: 0 3px 10px rgba(255, 94, 91, 0.45);
+      white-space: nowrap;
+      pointer-events: none;
+      z-index: 8;
+      animation: hintPulse 0.9s infinite alternate ease-in-out;
+    }
+
+    /* Cooked Dish (Draggable) */
+    .dish-wrapper {
+      position: absolute;
+      inset: 0;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      z-index: 30;
+    }
+
+    .dish-wrapper.visible {
+      display: flex;
+    }
+
+    .draggable-dish {
+      position: relative;
+      width: clamp(116px, 18.5vh, 162px);
+      height: clamp(116px, 18.5vh, 162px);
+      border-radius: 50%;
+      background: radial-gradient(circle at 50% 42%, #ffffff 0%, #fffdf9 68%, #f3e5d0 100%);
+      border: 5px solid #ffd166;
+      box-shadow: 0 10px 22px rgba(140, 80, 10, 0.28), inset 0 0 0 3px #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      cursor: grab;
+      touch-action: none;
+      will-change: transform;
+      animation: dishPopIn 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .draggable-dish.dragging {
+      cursor: grabbing;
+      box-shadow: 0 20px 34px rgba(140, 80, 10, 0.38), 0 0 0 8px rgba(255, 209, 102, 0.45);
+      z-index: 100;
+    }
+
+    .dish-badges {
+      position: absolute;
+      top: -12px;
+      display: flex;
+      gap: 4px;
+      pointer-events: none;
+    }
+
+    .mini-badge {
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 10px;
+      font-weight: 900;
+      color: #fff;
+      border: 2px solid #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      white-space: nowrap;
+    }
+
+    .mini-badge.new-recipe {
+      background: #2ec4b6;
+    }
+
+    .mini-badge.fav-match {
+      background: #ff4d6d;
+    }
+
+    .dish-emoji {
+      font-size: clamp(54px, 10vh, 84px);
+      line-height: 1;
+      filter: drop-shadow(0 4px 6px rgba(0,0,0,0.14));
+      pointer-events: none;
+    }
+
+    .dish-name-label {
+      margin-top: 2px;
+      background: rgba(255, 243, 205, 0.95);
+      border: 2px solid #ffb703;
+      border-radius: 999px;
+      padding: 1px 10px;
+      font-size: clamp(11px, 1.45vw, 14px);
+      font-weight: 900;
+      color: #6b3e08;
+      white-space: nowrap;
+      pointer-events: none;
+    }
+
+    /* Upward swipe guide arrow when dish is ready */
+    .drag-guide-arrow {
+      position: absolute;
+      top: -34px;
+      font-size: clamp(18px, 3vh, 25px);
+      color: #ff5e5b;
+      font-weight: 900;
+      pointer-events: none;
+      animation: arrowFloatUp 0.95s infinite ease-in-out;
+      text-shadow: 0 2px 0 #ffffff, 0 -2px 0 #ffffff, 2px 0 0 #ffffff, -2px 0 0 #ffffff;
+      white-space: nowrap;
+    }
+
+    /* POP ("ポンッ！") Burst Overlay */
+    .pop-burst {
+      position: absolute;
+      top: -24px;
+      background: #ff5e5b;
+      color: #fff;
+      font-weight: 900;
+      font-size: clamp(18px, 3vw, 26px);
+      padding: 4px 16px;
+      border-radius: 999px;
+      border: 3px solid #fff;
+      box-shadow: 0 6px 16px rgba(255, 94, 91, 0.5);
+      pointer-events: none;
+      opacity: 0;
+      transform: scale(0.3);
+      z-index: 40;
+      white-space: nowrap;
+    }
+
+    .pop-burst.animate {
+      animation: popTextAnim 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Bottom Shelf: 12 Ingredients in 2 Clean Rows of 6 - Now larger! */
+    .ingredients-shelf {
+      width: 100%;
+      max-width: 1120px;
+      background: linear-gradient(180deg, var(--wood-light) 0%, var(--wood-dark) 100%);
+      border: 4px solid var(--wood-border);
+      border-radius: 22px;
+      padding: 7px 14px 10px;
+      box-shadow: 0 5px 0 var(--wood-border), 0 8px 16px rgba(90, 45, 10, 0.25);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      z-index: 10;
+      flex-shrink: 0;
+    }
+
+    .shelf-instruction {
+      font-size: clamp(12px, 1.55vw, 15px);
+      font-weight: 900;
+      color: #fff9ec;
+      text-shadow: 0 2px 2px rgba(0, 0, 0, 0.35);
+      letter-spacing: 0.02em;
+      text-align: center;
+    }
+
+    .ingredients-row {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      column-gap: clamp(10px, 1.5vw, 16px);
+      row-gap: clamp(8px, 1.3vh, 13px);
+    }
+
+    .ingredient-btn {
+      width: 100%;
+      height: clamp(50px, 8.2vh, 72px);
+      background: radial-gradient(circle at 50% 35%, #ffffff 0%, #fff8eb 100%);
+      border: 3px solid #ffd166;
+      border-radius: 15px;
+      box-shadow: 0 3px 0 #d99b26, 0 4px 8px rgba(0, 0, 0, 0.12);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      cursor: pointer;
+      transition: transform 0.12s ease, box-shadow 0.12s ease, opacity 0.2s ease, border-color 0.2s ease;
+      position: relative;
+      touch-action: manipulation;
+    }
+
+    .ingredient-btn:active {
+      transform: translateY(2px) scale(0.95);
+      box-shadow: 0 1px 0 #d99b26;
+    }
+
+    .ingredient-btn.disabled {
+      opacity: 0.42;
+      pointer-events: none;
+      filter: grayscale(0.25);
+    }
+
+    .ingredient-btn.hint-glow {
+      border-color: #ff4d6d;
+      background: #fff0f3;
+      box-shadow: 0 0 0 4px rgba(255, 77, 109, 0.45), 0 3px 0 #c9184a;
+      animation: hintPulse 0.55s infinite alternate;
+    }
+
+    .ingredient-emoji {
+      font-size: clamp(25px, 4.4vh, 38px);
+      line-height: 1;
+      filter: drop-shadow(0 2px 3px rgba(0,0,0,0.12));
+    }
+
+    .ingredient-label {
+      font-size: clamp(10px, 1.3vw, 13px);
+      font-weight: 900;
+      color: var(--text-dark);
+      white-space: nowrap;
+    }
+
+    /* Flying ingredient clone & effects layer */
+    .fx-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 200;
+      overflow: hidden;
+    }
+
+    .flying-item {
+      position: absolute;
+      font-size: clamp(42px, 6.8vh, 60px);
+      line-height: 1;
+      transform: translate(-50%, -50%);
+      filter: drop-shadow(0 8px 10px rgba(0,0,0,0.18));
+      will-change: transform, left, top;
+    }
+
+    .fx-particle {
+      position: absolute;
+      font-size: clamp(20px, 3.5vh, 32px);
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      animation: particleFloat 0.95s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    /* Modals (Name Edit, Recipe Book, Save & Theme Settings) */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(50, 30, 10, 0.6);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 300;
+      padding: 14px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background: #fffdf7;
+      border: 4px solid #ffb703;
+      border-radius: 26px;
+      padding: 18px;
+      width: 100%;
+      max-width: 440px;
+      max-height: 88vh;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.28);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .modal-card.wide {
+      max-width: 860px;
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      border-bottom: 2px dashed #ffd166;
+      padding-bottom: 8px;
+    }
+
+    .modal-title {
+      font-size: clamp(16px, 2.1vw, 21px);
+      font-weight: 900;
+      color: var(--text-dark);
+    }
+
+    .close-pill-btn {
+      background: #ff5e5b;
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 14px;
+      font-weight: 900;
+      cursor: pointer;
+      box-shadow: 0 3px 0 #c93b38;
+    }
+
+    .modal-scroll-body {
+      overflow-y: auto;
+      touch-action: pan-y;
+      padding-right: 4px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-height: 68vh;
+    }
+
+    /* Recipe Book Grid */
+    .recipe-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+      gap: 10px;
+      text-align: left;
+    }
+
+    .recipe-card {
+      background: #ffffff;
+      border: 3px solid #ffe099;
+      border-radius: 18px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      justify-content: flex-start;
+      transition: transform 0.12s ease;
+    }
+
+    .recipe-card.discovered {
+      border-color: #ffb703;
+      background: linear-gradient(135deg, #ffffff 0%, #fff9e6 100%);
+    }
+
+    .recipe-card.undiscovered {
+      background: #f8f9fa;
+      border-style: dashed;
+      border-color: #ced4da;
+      color: #868e96;
+    }
+
+    .recipe-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      width: 100%;
+    }
+
+    .recipe-icon {
+      font-size: 34px;
+      width: 44px;
+      height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #fff3cd;
+      border-radius: 12px;
+      flex-shrink: 0;
+    }
+
+    .recipe-card.undiscovered .recipe-icon {
+      background: #e9ecef;
+      font-size: 22px;
+      font-weight: 900;
+    }
+
+    .recipe-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .recipe-title {
+      font-size: 13px;
+      font-weight: 900;
+      color: var(--text-dark);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .recipe-ingredients-formula {
+      font-size: 15px;
+      letter-spacing: 1px;
+    }
+
+    .recipe-count-tag {
+      font-size: 11px;
+      font-weight: 800;
+      color: #d67f00;
+    }
+
+    /* Theme & Save Settings Cards */
+    .settings-section {
+      background: #ffffff;
+      border: 2px solid #ffe099;
+      border-radius: 18px;
+      padding: 12px 14px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .settings-heading {
+      font-size: 15px;
+      font-weight: 900;
+      color: var(--text-dark);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .theme-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .theme-btn {
+      padding: 10px;
+      border-radius: 14px;
+      border: 3px solid #dee2e6;
+      background: #f8f9fa;
+      font-size: 13px;
+      font-weight: 900;
+      color: var(--text-dark);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .theme-btn.active {
+      border-color: #ff5e5b;
+      background: #fff0f3;
+    }
+
+    .theme-btn.locked {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+
+    .modal-input {
+      width: 100%;
+      padding: 12px 16px;
+      font-size: 18px;
+      font-weight: 800;
+      border: 3px solid #ffd166;
+      border-radius: 14px;
+      outline: none;
+      text-align: center;
+      color: var(--text-dark);
+      user-select: text;
+      -webkit-user-select: text;
+    }
+
+    .modal-btns {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .modal-btn {
+      flex: 1;
+      min-width: 120px;
+      padding: 10px 14px;
+      border-radius: 14px;
+      border: none;
+      font-size: 14px;
+      font-weight: 900;
+      cursor: pointer;
+    }
+
+    .modal-btn.primary {
+      background: #ff5e5b;
+      color: #ffffff;
+      box-shadow: 0 4px 0 #c93b38;
+    }
+
+    .modal-btn.secondary {
+      background: #e9ecef;
+      color: #495057;
+      box-shadow: 0 4px 0 #adb5bd;
+    }
+
+    .modal-btn.accent {
+      background: #2ec4b6;
+      color: #ffffff;
+      box-shadow: 0 4px 0 #1b8a7f;
+    }
+
+    .save-toast {
+      font-size: 13px;
+      font-weight: 800;
+      color: #2ec4b6;
+      min-height: 18px;
+      text-align: center;
+    }
+
+    /* Keyframes */
+    @keyframes potShake {
+      0%   { transform: rotate(0deg) scale(1.04); }
+      20%  { transform: rotate(-9deg) translateY(-4px) scale(1.08); }
+      40%  { transform: rotate(9deg) translateY(-2px) scale(1.08); }
+      60%  { transform: rotate(-7deg) translateY(-5px) scale(1.06); }
+      80%  { transform: rotate(7deg) translateY(-2px) scale(1.06); }
+      100% { transform: rotate(0deg) scale(1.04); }
+    }
+
+    @keyframes potReceive {
+      0%   { transform: scale(1); }
+      40%  { transform: scale(1.18, 0.86); }
+      75%  { transform: scale(0.94, 1.08); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes hintPulse {
+      0%   { transform: scale(0.96) translateY(0); }
+      100% { transform: scale(1.05) translateY(-3px); }
+    }
+
+    @keyframes dishPopIn {
+      0%   { transform: scale(0.2) rotate(-12deg); opacity: 0; }
+      70%  { transform: scale(1.12) rotate(4deg); opacity: 1; }
+      100% { transform: scale(1) rotate(0deg); opacity: 1; }
+    }
+
+    @keyframes popTextAnim {
+      0%   { opacity: 0; transform: scale(0.3) translateY(20px); }
+      30%  { opacity: 1; transform: scale(1.25) translateY(-10px); }
+      65%  { opacity: 1; transform: scale(1.05) translateY(-18px); }
+      100% { opacity: 0; transform: scale(0.9) translateY(-32px); }
+    }
+
+    @keyframes arrowFloatUp {
+      0%   { transform: translateY(5px); opacity: 0.65; }
+      50%  { transform: translateY(-9px); opacity: 1; }
+      100% { transform: translateY(5px); opacity: 0.65; }
+    }
+
+    @keyframes pulseMouth {
+      0%   { transform: translateX(-50%) scale(0.92); }
+      100% { transform: translateX(-50%) scale(1.18); }
+    }
+
+    @keyframes chewBounce {
+      0%, 100% { transform: scale(1, 1); }
+      50%      { transform: scale(1.12, 0.9); }
+    }
+
+    @keyframes happyJump {
+      0%, 100% { transform: translateY(0) scale(1); }
+      40%      { transform: translateY(-20px) scale(1.12) rotate(4deg); }
+      70%      { transform: translateY(-6px) scale(1.05) rotate(-4deg); }
+    }
+
+    @keyframes particleFloat {
+      0% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(0.5);
+      }
+      100% {
+        opacity: 0;
+        transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(1.35) rotate(var(--rot));
+      }
+    }
+  </style>
+</head>
+<body data-theme="sunny">
+  <div class="bg-decor"></div>
+  <div class="awning"></div>
+
+  <div class="app-container">
+    <!-- Top Header -->
+    <header class="top-bar">
+      <div class="status-group">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M 6 20 L 6 13.96 A 3.5 3.5 0 1 1 8.00 7.34 A 4 4 0 0 1 16.00 7.34 A 3.5 3.5 0 1 1 18 13.96 L 18 20 Z"/>
+            <line x1="6" y1="17" x2="18" y2="17"/>
+          </svg>
+        </div>
+        <div class="score-pill" title="たべたかず">
+          <span id="scoreStar" class="score-star">⭐</span>
+          <span><strong id="scoreCount">0</strong> さら</span>
+        </div>
+        <div id="chefRankBadge" class="rank-badge">🔰 みならいシェフ</div>
+      </div>
+
+      <button id="titleBadgeBtn" class="title-badge" type="button" title="ながおしで名前を変更">
+        <span class="hold-progress"></span>
+        <span><span id="restaurantTitleText">どうぶつレストラン</span> ✏️</span>
+      </button>
+
+      <div class="top-actions">
+        <button id="recipeBookBtn" class="icon-btn book-btn" type="button">
+          📖 <span>ずかん (<span id="recipeCountText">0</span>/30)</span>
+        </button>
+        <button id="settingsBtn" class="icon-btn save-btn" type="button" title="ながおしで開く">
+          <span class="hold-progress"></span>
+          <span>💾 セーブ・せってい</span>
+        </button>
+        <button id="soundToggleBtn" class="icon-btn" type="button">
+          <span id="soundIcon">🔊</span>
+          <span id="soundLabel">おと ON</span>
+        </button>
+        <button id="fullscreenBtn" class="icon-btn fs-btn" type="button">
+          <span id="fsIcon">🔲</span>
+          <span id="fsLabel">ぜんがめん</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Left-Side Dock: 10 Animal Friends & Friendship Counter -->
+    <aside class="animal-side-dock" aria-label="どうぶつたち">
+      <div class="animal-dock-label">🐾 どうぶつ</div>
+      <div class="animal-selector" id="animalSelector">
+        <button type="button" class="animal-tab active" data-animal="bear" data-lv="0" aria-label="くま">🐻</button>
+        <button type="button" class="animal-tab" data-animal="rabbit" data-lv="0" aria-label="うさぎ">🐰</button>
+        <button type="button" class="animal-tab" data-animal="cat" data-lv="0" aria-label="ねこ">🐱</button>
+        <button type="button" class="animal-tab" data-animal="dog" data-lv="0" aria-label="いぬ">🐶</button>
+        <button type="button" class="animal-tab" data-animal="panda" data-lv="0" aria-label="ぱんだ">🐼</button>
+        <button type="button" class="animal-tab" data-animal="lion" data-lv="0" aria-label="らいおん">🦁</button>
+        <button type="button" class="animal-tab" data-animal="penguin" data-lv="0" aria-label="ぺんぎん">🐧</button>
+        <button type="button" class="animal-tab" data-animal="koala" data-lv="0" aria-label="こあら">🐨</button>
+        <button type="button" class="animal-tab" data-animal="fox" data-lv="0" aria-label="きつね">🦊</button>
+        <button type="button" class="animal-tab" data-animal="hamster" data-lv="0" aria-label="はむすたー">🐹</button>
+      </div>
+    </aside>
+
+    <!-- Upper Center Section: Current Animal Customer -->
+    <section class="animal-stage">
+      <div class="animal-wrapper">
+        <div class="speech-bubble">
+          <span id="speechBubble">おなかすいたな〜！</span>
+          <div class="craving-row" id="cravingRow">
+            <span id="cravingText">🍴 リクエスト: カレーライス</span>
+            <button type="button" id="hintBtn" class="hint-mini-btn">💡 ヒント</button>
+          </div>
+        </div>
+        <div id="animalCharacter" class="animal-character">
+          <span id="animalEmoji" class="animal-emoji">🐻</span>
+          <div id="mouthZone" class="mouth-zone">👄</div>
+        </div>
+        <div class="animal-table"></div>
+      </div>
+    </section>
+
+    <!-- Middle Section: Cooking Pot & Finished Dish -->
+    <section class="cooking-stage">
+      <!-- 3 Ingredient Slots (Tap to remove ingredient) -->
+      <div class="pot-slots" id="potSlots">
+        <div class="slot-circle" id="slot0" title="タップでとりだす"></div>
+        <div class="slot-circle" id="slot1" title="タップでとりだす"></div>
+        <div class="slot-circle" id="slot2" title="タップでとりだす"></div>
+      </div>
+
+      <!-- The Pot -->
+      <div id="potContainer" class="pot-container" role="button" tabindex="0" aria-label="おなべ">
+        <div class="fever-banner">🌟 キラキラフィーバー！<br>（⭐2ばい）</div>
+        <div id="popBurst" class="pop-burst">ポンッ！✨</div>
+        <div class="pot-svg-wrap" id="potVisual">
+          <!-- Cute Custom SVG Cooking Pot -->
+          <svg viewBox="0 0 220 185" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="80" cy="24" r="10" fill="rgba(255,255,255,0.75)"/>
+            <circle cx="110" cy="16" r="13" fill="rgba(255,255,255,0.85)"/>
+            <circle cx="140" cy="24" r="10" fill="rgba(255,255,255,0.75)"/>
+            <rect x="10" y="72" width="34" height="24" rx="12" fill="#7f8cfa" stroke="#4f5bd5" stroke-width="5"/>
+            <rect x="176" y="72" width="34" height="24" rx="12" fill="#7f8cfa" stroke="#4f5bd5" stroke-width="5"/>
+            <path id="potBodyPath" d="M34 65 H186 V118 C186 154 156 174 110 174 C64 174 34 154 34 118 Z" fill="#8e9aaf" stroke="#4a5568" stroke-width="6"/>
+            <path d="M46 72 H85 V158 C62 152 46 136 46 114 Z" fill="rgba(255,255,255,0.25)"/>
+            <ellipse cx="110" cy="65" rx="78" ry="26" fill="#cbd5e1" stroke="#4a5568" stroke-width="6"/>
+            <ellipse id="soupSurface" cx="110" cy="65" rx="66" ry="19" fill="#ff7b54"/>
+            <circle cx="88" cy="62" r="6" fill="#ffd166"/>
+            <circle cx="128" cy="68" r="8" fill="#ffd166"/>
+            <circle cx="112" cy="58" r="5" fill="#fff3b0"/>
+            <circle cx="92" cy="118" r="6" fill="#2d3748"/>
+            <circle cx="128" cy="118" r="6" fill="#2d3748"/>
+            <ellipse cx="80" cy="126" rx="7" ry="4" fill="#ff8fa3"/>
+            <ellipse cx="140" cy="126" rx="7" ry="4" fill="#ff8fa3"/>
+            <path d="M101 122 Q110 132 119 122" fill="none" stroke="#2d3748" stroke-width="5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div id="potActionHint" class="action-hint">すきな たべものを 3つ いれてね！</div>
+      </div>
+
+      <!-- Finished Dish (Appears after tapping ready pot) -->
+      <div id="dishWrapper" class="dish-wrapper">
+        <div id="draggableDish" class="draggable-dish">
+          <div class="drag-guide-arrow">⬆️ おくちへ あーん！</div>
+          <div class="dish-badges">
+            <span id="newRecipeBadge" class="mini-badge new-recipe" style="display:none;">🆕 はっけん！</span>
+            <span id="favMatchBadge" class="mini-badge fav-match" style="display:none;">💖 リクエスト大成功！</span>
+          </div>
+          <span id="dishEmoji" class="dish-emoji">🍛</span>
+          <span id="dishNameLabel" class="dish-name-label">カレーライス</span>
+        </div>
+        <div id="dishActionHint" class="action-hint">りょうりを おくちへ はこんでね！👆</div>
+      </div>
+    </section>
+
+    <!-- Bottom Section: 12 Ingredients Shelf (2 rows of 6) -->
+    <section class="ingredients-shelf">
+      <div class="shelf-instruction" id="shelfInstruction">👇 たべものを 3つ タップして おなべに いれよう！</div>
+      <div class="ingredients-row" id="ingredientsRow">
+        <button type="button" class="ingredient-btn" data-id="apple" data-emoji="🍎" data-name="りんご">
+          <span class="ingredient-emoji">🍎</span>
+          <span class="ingredient-label">りんご</span>
+        </button>
+        <button type="button" class="ingredient-btn" data-id="strawberry" data-emoji="🍓" data-name="いちご">
+          <span class="ingredient-emoji">🍓</span>
+          <span class="ingredient-label">いちご</span>
+        </button>
+        <button type="button" class="ingredient-btn" data-id="carrot" data-emoji="🥕" data-name="にんじん">
+          <span class="ingredient-emoji">🥕</span>
+          <span class="ingredient-label">にんじん</span>
+        </button>
+        <button type="button" class="ingredient-btn" data-id="tomato" data-emoji="🍅" data-name="とまと">
+          <span class="ingredient-emoji">🍅</span>
+          <span class="ingredient-label">とまと</span>
+        </button>
+        <button type="button" class="ingredient-btn" data-id="meat" data-emoji="🍖" data-name="おにく">
+          <span class="ingredient-emoji">🍖</span>
+          <span class="ingredient-label">おにく</span>
+        </button>
+        <button type="button" class="ingredient-btn" data-id="fish" data-emoji="🐟" data-name="おさかな">
+          <span class="ingredient-emoji">🐟</span>
+          <span class="ingredient-label">おさかな</span>
+        </button>
+        <button type="button" class="ingredient-btn" data-id="egg" data-emoji="🥚" data-name="たまご">
+          <span class="ingredient-emoji">🥚</span>
+          <span class="ingredient-label">たまご</span>
+        </button>
+        <button type="button" class="ingredient-btn" data-id="milk" data-emoji="🥛" data-name="みるく">
+          <span class="ingredient-emoji">🥛</span>
+          <span class="ingredient-label">みるく</span>
+        </button>
+        <button type="button" class="ingredient-btn" data-id="cheese" data-emoji="🧀" data-name="ちーず">
+          <span class="ingredient-emoji">🧀</span>
+          <span class="ingredient-label">ちーず</span>
+        </button>
+        <button type="button" class="ingredient-btn" data-id="rice" data-emoji="🍚" data-name="ごはん">
+          <span class="ingredient-emoji">🍚</span>
+          <span class="ingredient-label">ごはん</span>
+        </button>
+        <button type="button" class="ingredient-btn" data-id="bread" data-emoji="🍞" data-name="ぱん">
+          <span class="ingredient-emoji">🍞</span>
+          <span class="ingredient-label">ぱん</span>
+        </button>
+        <button type="button" class="ingredient-btn" data-id="choco" data-emoji="🍫" data-name="ちょこ">
+          <span class="ingredient-emoji">🍫</span>
+          <span class="ingredient-label">ちょこ</span>
+        </button>
+      </div>
+    </section>
+  </div>
+
+  <!-- Particle & Flying Clones Layer -->
+  <div id="fxLayer" class="fx-layer"></div>
+
+  <!-- 1. Chef Name Modal -->
+  <div id="nameModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-title">🍳 レストランの なまえ</div>
+      <input id="chefNameInput" class="modal-input" type="text" maxlength="20" value="どうぶつレストラン" placeholder="〇〇シェフのレストラン">
+      <div class="modal-btns">
+        <button id="cancelNameBtn" type="button" class="modal-btn secondary">とじる</button>
+        <button id="saveNameBtn" type="button" class="modal-btn primary">けってい！</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Recipe Book Modal (レシピずかん) -->
+  <div id="recipeModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-card wide">
+      <div class="modal-header">
+        <div class="modal-title">📖 はっけん！レシピずかん (<span id="modalRecipeProgress">0/30</span>)</div>
+        <button id="closeRecipeModalBtn" type="button" class="close-pill-btn">✖ とじる</button>
+      </div>
+      <div style="font-size: 13px; font-weight: 800; color: #6b3e08; text-align: left;">
+        💡 まだ見つけていない料理は、2つの食材ヒントと「❓」をたよりに、3つ目の食材をいろいろためして発見しよう！
+      </div>
+      <div class="modal-scroll-body">
+        <div id="recipeGrid" class="recipe-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Save & Theme Settings Modal (セーブ・きせかえ・データ管理) -->
+  <div id="settingsModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-title">💾 セーブ・おみせのきせかえ</div>
+        <button id="closeSettingsModalBtn" type="button" class="close-pill-btn">✖ とじる</button>
+      </div>
+      <div class="modal-scroll-body">
+        <div class="settings-section">
+          <div class="settings-heading">🍳 おみせの なまえ</div>
+          <div class="modal-btns">
+            <button type="button" id="openNameFromSettingsBtn" class="modal-btn accent">なまえを へんこうする ✏️</button>
+          </div>
+        </div>
+
+        <div class="settings-section">
+          <div class="settings-heading">🎨 おみせの きせかえテーマ（ごちそうさま数で解放！）</div>
+          <div class="theme-grid" id="themeGrid">
+            <button type="button" class="theme-btn active" data-theme-id="sunny" data-req="0">
+              <span>☀️ ひだまりレストラン</span>
+              <span class="theme-status">OK</span>
+            </button>
+            <button type="button" class="theme-btn" data-theme-id="berry" data-req="5">
+              <span>🍓 いちごカフェ</span>
+              <span class="theme-status">5さら〜</span>
+            </button>
+            <button type="button" class="theme-btn" data-theme-id="night" data-req="12">
+              <span>🌙 ほしぞらディナー</span>
+              <span class="theme-status">12さら〜</span>
+            </button>
+            <button type="button" class="theme-btn" data-theme-id="rainbow" data-req="20">
+              <span>🌈 にじいろパーティー</span>
+              <span class="theme-status">20さら〜</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="settings-section">
+          <div class="settings-heading">💾 オートセーブと記録の削除</div>
+          <div style="font-size: 12px; color: #555; line-height: 1.45;">
+            レシピ・ごちそうさま数・なかよし度・お店の名前は自動で保存されます。
+          </div>
+          <div id="saveStatusToast" class="save-toast">✅ 自動セーブ済み（いつでも続きから遊べます）</div>
+          <div class="modal-btns">
+            <button type="button" id="clearAllDataBtn" class="modal-btn secondary" style="font-size:12px;">すべての記録をさいしょからに戻す</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      // --- Ingredient Master ---
+      const INGREDIENTS = {
+        apple:      { emoji: '🍎', name: 'りんご',   cat: 'fruit' },
+        strawberry: { emoji: '🍓', name: 'いちご',   cat: 'fruit' },
+        carrot:     { emoji: '🥕', name: 'にんじん', cat: 'veggie' },
+        tomato:     { emoji: '🍅', name: 'とまと',   cat: 'veggie' },
+        meat:       { emoji: '🍖', name: 'おにく',   cat: 'meat' },
+        fish:       { emoji: '🐟', name: 'おさかな', cat: 'fish' },
+        egg:        { emoji: '🥚', name: 'たまご',   cat: 'egg' },
+        milk:       { emoji: '🥛', name: 'みるく',   cat: 'dairy' },
+        cheese:     { emoji: '🧀', name: 'ちーず',   cat: 'dairy' },
+        rice:       { emoji: '🍚', name: 'ごはん',   cat: 'grain' },
+        bread:      { emoji: '🍞', name: 'ぱん',     cat: 'grain' },
+        choco:      { emoji: '🍫', name: 'ちょこ',   cat: 'sweet' }
+      };
+
+      // --- 10 Animals with Favorite Recipe Pools ---
+      const ANIMALS = {
+        bear:    { emoji: '🐻', name: 'くまさん',       hungryMsg: 'おなかすいたな〜！', readyMsg: 'わぁ！おいしそう！', openMsg: 'あーーん！👄', happyMsg: 'モグモグ… おいしい〜！💕', favRecipes: ['curry', 'apple_curry', 'steak', 'hamburg', 'pancake'] },
+        rabbit:  { emoji: '🐰', name: 'うさぎさん',     hungryMsg: 'はやく たべたいな♪', readyMsg: 'いいにおい〜！✨', openMsg: 'あーーん！👄', happyMsg: 'ピョンピョン！だいすき！🥕', favRecipes: ['potage', 'stew', 'apple_pie', 'fruit_punch', 'sandwich'] },
+        cat:     { emoji: '🐱', name: 'ねこさん',       hungryMsg: 'おなか ペコペコにゃ〜', readyMsg: 'ごちそうだにゃ！🎵', openMsg: 'あーーん！👄', happyMsg: 'ゴロゴロ♪ さいこうにゃ！🐟', favRecipes: ['sushi', 'sashimi', 'yakizakana', 'gratin', 'pudding'] },
+        dog:     { emoji: '🐶', name: 'いぬさん',       hungryMsg: 'ごはん まだかなワン！', readyMsg: 'やったー！ごはん！', openMsg: 'あーーん！👄', happyMsg: 'ワンワン！ありがとう！🍖', favRecipes: ['steak', 'hamburg', 'burger', 'oyakodon', 'omurice'] },
+        panda:   { emoji: '🐼', name: 'ぱんださん',     hungryMsg: 'おいしいもの たべたいな', readyMsg: 'わくわくするね！✨', openMsg: 'あーーん！👄', happyMsg: 'ニコニコ♪ おなかいっぱい！🎋', favRecipes: ['omurice', 'shortcake', 'parfait', 'risotto', 'stew'] },
+        lion:    { emoji: '🦁', name: 'らいおんさん',   hungryMsg: 'ガオ〜！おなかすいたぞ！', readyMsg: 'すごい ごちそうだ！', openMsg: 'あーーん！👄', happyMsg: 'ガオ〜！とっても うまいぞ！👑', favRecipes: ['steak', 'burger', 'curry', 'meat_pasta', 'pizza'] },
+        penguin: { emoji: '🐧', name: 'ぺんぎんさん',   hungryMsg: 'パタパタ♪ おなかすいた！', readyMsg: 'わぁ〜！すてき！✨', openMsg: 'あーーん！👄', happyMsg: 'ツルツル♪ さいこうだよ！❄️', favRecipes: ['sushi', 'sashimi', 'parfait', 'choco_sundae', 'fruit_punch'] },
+        koala:   { emoji: '🐨', name: 'こあらさん',     hungryMsg: 'ねむいけど ごはんたべたいな', readyMsg: 'いいかおりだね〜♪', openMsg: 'あーーん！👄', happyMsg: 'むしゃむしゃ… しあわせ〜🌿', favRecipes: ['pancake', 'pudding', 'cheesecake', 'crepe', 'potage'] },
+        fox:     { emoji: '🦊', name: 'きつねさん',     hungryMsg: 'コンコン！いいにおい！', readyMsg: 'とっても おいしそう！', openMsg: 'あーーん！👄', happyMsg: 'コンコン♪ ほっぺがおちそう！🍁', favRecipes: ['pizza', 'fondue', 'gratin', 'apple_pie', 'oyakodon'] },
+        hamster: { emoji: '🐹', name: 'はむすたーさん', hungryMsg: 'ほっぺた いっぱい たべたいな', readyMsg: 'わあ！ごちそうだ〜！', openMsg: 'あーーん！👄', happyMsg: 'モグモグ！ほっぺが まんまる！🌻', favRecipes: ['cheesecake', 'fondue', 'gateau', 'crepe', 'baked_apple'] }
+      };
+
+      const ANIMAL_KEYS = Object.keys(ANIMALS);
+
+      // --- 30 Deterministic Recipes (Using 100% Fire HD 10 compatible emojis; 🧀 used for fondue instead of U+1FAD5) ---
+      const RECIPES = [
+        { id: 'curry',       emoji: '🍛', name: 'カレーライス',           combo: ['carrot', 'meat', 'rice'],         group: 'savory' },
+        { id: 'apple_curry', emoji: '🍛', name: 'りんごのあまくちカレー', combo: ['apple', 'carrot', 'meat'],        group: 'savory' },
+        { id: 'omurice',     emoji: '🍳', name: 'ふわとろオムライス',     combo: ['egg', 'rice', 'tomato'],          group: 'savory' },
+        { id: 'sushi',       emoji: '🍣', name: 'おすしセット',           combo: ['egg', 'fish', 'rice'],            group: 'fish' },
+        { id: 'sashimi',     emoji: '🍱', name: 'おさしみごぜん',         combo: ['fish', 'fish', 'rice'],           group: 'fish' },
+        { id: 'yakizakana',  emoji: '🐟', name: 'やきざかな定食',         combo: ['fish', 'fish', 'fish'],           group: 'fish' },
+        { id: 'steak',       emoji: '🥩', name: 'ごちそうステーキ',       combo: ['meat', 'meat', 'meat'],           group: 'meat' },
+        { id: 'hamburg',     emoji: '🍽️', name: 'ハンバーグプレート',     combo: ['carrot', 'egg', 'meat'],          group: 'meat' },
+        { id: 'burger',      emoji: '🍔', name: '特製チーズバーガー',     combo: ['bread', 'cheese', 'meat'],        group: 'meat' },
+        { id: 'pizza',       emoji: '🍕', name: 'マルゲリータピザ',       combo: ['bread', 'cheese', 'tomato'],      group: 'savory' },
+        { id: 'sandwich',    emoji: '🥪', name: 'ミックスサンド',         combo: ['bread', 'egg', 'tomato'],         group: 'savory' },
+        { id: 'stew',        emoji: '🍲', name: 'ほかほかシチュー',       combo: ['carrot', 'meat', 'milk'],         group: 'savory' },
+        { id: 'gratin',      emoji: '🥘', name: 'おさかなグラタン',       combo: ['cheese', 'fish', 'milk'],         group: 'fish' },
+        { id: 'fondue',      emoji: '🧀', name: 'とろ〜りチーズフォンデュ', combo: ['bread', 'cheese', 'cheese'],    group: 'savory' },
+        { id: 'potage',      emoji: '🥣', name: 'にんじんポタージュ',     combo: ['carrot', 'carrot', 'milk'],       group: 'veggie' },
+        { id: 'risotto',     emoji: '🍅', name: 'トマトチーズリゾット',   combo: ['cheese', 'rice', 'tomato'],       group: 'savory' },
+        { id: 'oyakodon',    emoji: '🍚', name: 'ほかほかおやこどん',     combo: ['egg', 'meat', 'rice'],            group: 'meat' },
+        { id: 'meat_pasta',  emoji: '🍝', name: 'ミートソースパスタ',     combo: ['cheese', 'meat', 'tomato'],       group: 'meat' },
+        { id: 'shortcake',   emoji: '🍰', name: 'いちごショートケーキ',   combo: ['egg', 'milk', 'strawberry'],      group: 'sweet' },
+        { id: 'parfait',     emoji: '🍨', name: 'いちごパフェ',           combo: ['strawberry', 'strawberry', 'strawberry'], group: 'sweet' },
+        { id: 'apple_pie',   emoji: '🥧', name: 'やきたてアップルパイ',   combo: ['apple', 'bread', 'egg'],          group: 'sweet' },
+        { id: 'baked_apple', emoji: '🍎', name: 'まるごと焼きりんご',     combo: ['apple', 'apple', 'apple'],        group: 'sweet' },
+        { id: 'pancake',     emoji: '🥞', name: 'ふわふわパンケーキ',     combo: ['bread', 'egg', 'milk'],           group: 'sweet' },
+        { id: 'pudding',     emoji: '🍮', name: 'とろけるプリン',         combo: ['egg', 'egg', 'milk'],             group: 'sweet' },
+        { id: 'gateau',      emoji: '🍫', name: 'ガトーショコラ',         combo: ['choco', 'egg', 'milk'],           group: 'sweet' },
+        { id: 'choco_sundae',emoji: '🍨', name: 'チョコサンデー',         combo: ['choco', 'choco', 'milk'],         group: 'sweet' },
+        { id: 'crepe',       emoji: '🍓', name: 'いちごチョコクレープ',   combo: ['bread', 'choco', 'strawberry'],   group: 'sweet' },
+        { id: 'fruit_punch', emoji: '🍹', name: 'フルーツポンチ',         combo: ['apple', 'milk', 'strawberry'],    group: 'sweet' },
+        { id: 'cheesecake',  emoji: '🍰', name: 'ベイクドチーズケーキ',   combo: ['cheese', 'egg', 'milk'],          group: 'sweet' },
+        { id: 'rainbow_soup',emoji: '🌈', name: 'まほうのレインボースープ', combo: ['choco', 'fish', 'strawberry'],  group: 'magic' }
+      ];
+
+      // Build lookup map for exact sorted combos
+      const EXACT_RECIPE_MAP = {};
+      RECIPES.forEach(r => {
+        const key = r.combo.slice().sort().join('+');
+        EXACT_RECIPE_MAP[key] = r;
+      });
+
+      // Deterministic, sensible recipe resolver for ANY 3 ingredients (Rainbow soup only on rare secret combos!)
+      function resolveRecipe(ingredientIds) {
+        const sorted = ingredientIds.slice().sort();
+        const key = sorted.join('+');
+        if (EXACT_RECIPE_MAP[key]) {
+          return EXACT_RECIPE_MAP[key];
+        }
+
+        const counts = {};
+        sorted.forEach(id => { counts[id] = (counts[id] || 0) + 1; });
+
+        const sweetStrict = (counts.apple || 0) + (counts.strawberry || 0) + (counts.choco || 0);
+        const savoryStrict = (counts.meat || 0) + (counts.fish || 0) + (counts.carrot || 0) + (counts.tomato || 0) + (counts.rice || 0);
+
+        // Only trigger rainbow_soup when fish is directly combined with chocolate & fruit (very rare secret!)
+        if (counts.fish && counts.choco && (counts.strawberry || counts.apple)) {
+          return RECIPES.find(r => r.id === 'rainbow_soup');
+        }
+
+        // Apple + savory curry ingredients -> Apple Curry
+        if (counts.apple && (counts.carrot || counts.meat) && savoryStrict >= 2) {
+          return RECIPES.find(r => r.id === 'apple_curry');
+        }
+
+        let candidates = RECIPES.filter(r => r.id !== 'rainbow_soup');
+        if (sweetStrict > savoryStrict) {
+          candidates = candidates.filter(r => r.group === 'sweet');
+        } else if (savoryStrict > sweetStrict) {
+          candidates = candidates.filter(r => r.group !== 'sweet');
+        }
+
+        let bestRecipe = candidates[0];
+        let bestScore = -999;
+
+        candidates.forEach(r => {
+          const rCounts = {};
+          r.combo.forEach(id => { rCounts[id] = (rCounts[id] || 0) + 1; });
+
+          let overlap = 0;
+          let distinctOverlap = 0;
+          Object.keys(counts).forEach(id => {
+            if (rCounts[id]) {
+              overlap += Math.min(counts[id], rCounts[id]);
+              distinctOverlap += 1;
+            }
+          });
+
+          let score = overlap * 15 + distinctOverlap * 8;
+
+          if (r.group === 'fish' && !counts.fish) score -= 100;
+          if (r.group === 'meat' && !counts.meat) score -= 100;
+          if (rCounts.choco && !counts.choco) score -= 60;
+          if (rCounts.strawberry && !counts.strawberry) score -= 60;
+          if (rCounts.apple && !counts.apple) score -= 60;
+          if (rCounts.rice && !counts.rice) score -= 20;
+          if (rCounts.bread && !counts.bread) score -= 15;
+
+          if (score > bestScore) {
+            bestScore = score;
+            bestRecipe = r;
+          }
+        });
+
+        return bestRecipe;
+      }
+
+      // --- State ---
+      let state = {
+        phase: 'SELECTING', // 'SELECTING' | 'READY_TO_COOK' | 'COOKED' | 'FEEDING'
+        potIngredients: [],
+        inFlightCount: 0,
+        currentAnimal: 'bear',
+        currentCravingId: 'curry',
+        currentDish: null,
+        score: 0,
+        discoveredRecipes: {}, // { recipeId: count }
+        animalCounts: {},      // { animalKey: count }
+        theme: 'sunny',
+        soundEnabled: true,
+        isDragging: false,
+        dragOffsetX: 0,
+        dragOffsetY: 0,
+        dragCurrentX: 0,
+        dragCurrentY: 0
+      };
+
+      // --- DOM Elements ---
+      const scoreCountEl = document.getElementById('scoreCount');
+      const scoreStarEl = document.getElementById('scoreStar');
+      const chefRankBadge = document.getElementById('chefRankBadge');
+      const titleBadgeBtn = document.getElementById('titleBadgeBtn');
+      const restaurantTitleText = document.getElementById('restaurantTitleText');
+      const fullscreenBtn = document.getElementById('fullscreenBtn');
+      const fsIcon = document.getElementById('fsIcon');
+      const fsLabel = document.getElementById('fsLabel');
+      const recipeBookBtn = document.getElementById('recipeBookBtn');
+      const recipeCountText = document.getElementById('recipeCountText');
+      const settingsBtn = document.getElementById('settingsBtn');
+      const soundToggleBtn = document.getElementById('soundToggleBtn');
+      const soundIcon = document.getElementById('soundIcon');
+      const soundLabel = document.getElementById('soundLabel');
+
+      const animalSelector = document.getElementById('animalSelector');
+      const speechBubble = document.getElementById('speechBubble');
+      const cravingText = document.getElementById('cravingText');
+      const hintBtn = document.getElementById('hintBtn');
+      const animalCharacter = document.getElementById('animalCharacter');
+      const animalEmoji = document.getElementById('animalEmoji');
+
+      const slotEls = [
+        document.getElementById('slot0'),
+        document.getElementById('slot1'),
+        document.getElementById('slot2')
+      ];
+
+      const potContainer = document.getElementById('potContainer');
+      const popBurst = document.getElementById('popBurst');
+      const potActionHint = document.getElementById('potActionHint');
+
+      const dishWrapper = document.getElementById('dishWrapper');
+      const draggableDish = document.getElementById('draggableDish');
+      const newRecipeBadge = document.getElementById('newRecipeBadge');
+      const favMatchBadge = document.getElementById('favMatchBadge');
+      const dishEmoji = document.getElementById('dishEmoji');
+      const dishNameLabel = document.getElementById('dishNameLabel');
+
+      const shelfInstruction = document.getElementById('shelfInstruction');
+      const ingredientsRow = document.getElementById('ingredientsRow');
+      const ingredientBtns = Array.from(ingredientsRow.querySelectorAll('.ingredient-btn'));
+      const fxLayer = document.getElementById('fxLayer');
+
+      // Modals
+      const nameModal = document.getElementById('nameModal');
+      const chefNameInput = document.getElementById('chefNameInput');
+      const cancelNameBtn = document.getElementById('cancelNameBtn');
+      const saveNameBtn = document.getElementById('saveNameBtn');
+
+      const recipeModal = document.getElementById('recipeModal');
+      const closeRecipeModalBtn = document.getElementById('closeRecipeModalBtn');
+      const modalRecipeProgress = document.getElementById('modalRecipeProgress');
+      const recipeGrid = document.getElementById('recipeGrid');
+
+      const settingsModal = document.getElementById('settingsModal');
+      const closeSettingsModalBtn = document.getElementById('closeSettingsModalBtn');
+      const themeGrid = document.getElementById('themeGrid');
+      const saveStatusToast = document.getElementById('saveStatusToast');
+      const clearAllDataBtn = document.getElementById('clearAllDataBtn');
+
+      // --- Web Audio API Synthesizer (100% Offline Sound Effects) ---
+      let audioCtx = null;
+
+      function ensureAudio() {
+        if (!state.soundEnabled) return null;
+        try {
+          if (!audioCtx) {
+            const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+            if (AudioContextClass) {
+              audioCtx = new AudioContextClass();
+            }
+          }
+          if (audioCtx && audioCtx.state === 'suspended') {
+            const p = audioCtx.resume();
+            if (p && typeof p.catch === 'function') p.catch(() => {});
+          }
+        } catch (e) {}
+        return audioCtx;
+      }
+
+      function resumeAudioOnWake() {
+        if (!state.soundEnabled || !audioCtx) return;
+        try {
+          if (audioCtx.state === 'suspended' || audioCtx.state === 'interrupted') {
+            const p = audioCtx.resume();
+            if (p && typeof p.catch === 'function') p.catch(() => {});
+          }
+        } catch (e) {}
+      }
+
+      document.addEventListener('visibilitychange', () => {
+        if (!document.hidden) {
+          resumeAudioOnWake();
+        }
+      });
+
+      window.addEventListener('pageshow', () => {
+        resumeAudioOnWake();
+      });
+
+      function playTone(freqStart, freqEnd, duration, type, gainVal, delaySec) {
+        const ctx = ensureAudio();
+        if (!ctx) return;
+        try {
+          const startTime = ctx.currentTime + (delaySec || 0);
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = type || 'sine';
+          osc.frequency.setValueAtTime(freqStart, startTime);
+          if (freqEnd && freqEnd !== freqStart) {
+            osc.frequency.exponentialRampToValueAtTime(Math.max(20, freqEnd), startTime + duration);
+          }
+          gain.gain.setValueAtTime(gainVal || 0.18, startTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, startTime + duration);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(startTime);
+          osc.stop(startTime + duration + 0.02);
+        } catch (e) {}
+      }
+
+      function sfxThrow() {
+        playTone(320, 680, 0.16, 'sine', 0.18, 0);
+      }
+
+      function sfxSplash(count) {
+        const base = 380 + count * 90;
+        playTone(base, base * 1.4, 0.14, 'triangle', 0.22, 0);
+      }
+
+      function sfxPotReady() {
+        playTone(523.25, 659.25, 0.12, 'triangle', 0.2, 0);
+        playTone(659.25, 783.99, 0.16, 'triangle', 0.22, 0.12);
+      }
+
+      function sfxCookPop(isNew) {
+        playTone(220, 880, 0.15, 'sine', 0.28, 0);
+        playTone(523.25, 523.25, 0.25, 'triangle', 0.18, 0.1);
+        playTone(659.25, 659.25, 0.25, 'triangle', 0.18, 0.16);
+        playTone(783.99, 783.99, 0.30, 'triangle', 0.20, 0.22);
+        playTone(1046.5, 1046.5, 0.42, 'sine', 0.24, 0.28);
+        if (isNew) {
+          playTone(1318.5, 1567.98, 0.35, 'triangle', 0.22, 0.42);
+        }
+      }
+
+      function sfxHappyEat(isFav) {
+        playTone(350, 480, 0.11, 'sine', 0.22, 0);
+        playTone(380, 520, 0.11, 'sine', 0.22, 0.15);
+        playTone(523.25, 523.25, 0.14, 'triangle', 0.22, 0.32);
+        playTone(659.25, 659.25, 0.14, 'triangle', 0.22, 0.45);
+        playTone(783.99, 783.99, 0.14, 'triangle', 0.22, 0.58);
+        playTone(1046.5, 1046.5, 0.38, 'sine', 0.25, 0.72);
+        if (isFav) {
+          playTone(1174.66, 1567.98, 0.42, 'sine', 0.26, 0.90);
+        }
+      }
+
+      // --- Save & Load State (localStorage + JSON Export/Import) ---
+      const STORAGE_KEY = 'doubutsu_rest_save_v2';
+
+      function saveGameData() {
+        try {
+          const payload = {
+            title: restaurantTitleText.textContent,
+            score: state.score,
+            discoveredRecipes: state.discoveredRecipes,
+            animalCounts: state.animalCounts,
+            theme: state.theme
+          };
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+          localStorage.setItem('doubutsu_rest_title', payload.title);
+          localStorage.setItem('doubutsu_rest_score', String(payload.score));
+        } catch (e) {}
+      }
+
+      function loadSavedState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (parsed.title) {
+              restaurantTitleText.textContent = parsed.title;
+              chefNameInput.value = parsed.title;
+            }
+            if (typeof parsed.score === 'number') state.score = parsed.score;
+            if (parsed.discoveredRecipes && typeof parsed.discoveredRecipes === 'object') {
+              state.discoveredRecipes = parsed.discoveredRecipes;
+            }
+            if (parsed.animalCounts && typeof parsed.animalCounts === 'object') {
+              state.animalCounts = parsed.animalCounts;
+            }
+            if (parsed.theme) {
+              state.theme = parsed.theme;
+              document.body.setAttribute('data-theme', state.theme);
+            }
+            return;
+          }
+          const savedTitle = localStorage.getItem('doubutsu_rest_title');
+          if (savedTitle) {
+            restaurantTitleText.textContent = savedTitle;
+            chefNameInput.value = savedTitle;
+          }
+          const savedScore = localStorage.getItem('doubutsu_rest_score');
+          if (savedScore && !isNaN(parseInt(savedScore, 10))) {
+            state.score = parseInt(savedScore, 10);
+          }
+        } catch (e) {}
+      }
+
+      // --- Chef Rank & Craving Helpers ---
+      function getChefRank(score, discoveredCount) {
+        const total = score + discoveredCount * 2;
+        if (total >= 50) return '👑 でんせつの三つ星シェフ';
+        if (total >= 30) return '🌟 カリスマ料理長';
+        if (total >= 15) return '🍳 ひっぱりだこシェフ';
+        if (total >= 5)  return '🥄 なかよしシェフ';
+        return '🔰 みならいシェフ';
+      }
+
+      function isFeverTurn() {
+        return state.score > 0 && (state.score % 5 === 4);
+      }
+
+      function pickNewCravingForAnimal(animalKey) {
+        const animal = ANIMALS[animalKey];
+        const pool = animal.favRecipes;
+        const nextId = pool[Math.floor(Math.random() * pool.length)];
+        state.currentCravingId = nextId;
+      }
+
+      function getCurrentCravingRecipe() {
+        return RECIPES.find(r => r.id === state.currentCravingId) || RECIPES[0];
+      }
+
+      // --- Particle Effects ---
+      function spawnParticles(x, y, emojis, count) {
+        for (let i = 0; i < count; i++) {
+          const el = document.createElement('div');
+          el.className = 'fx-particle';
+          el.textContent = emojis[i % emojis.length];
+          const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.5;
+          const dist = 55 + Math.random() * 85;
+          const dx = Math.cos(angle) * dist;
+          const dy = Math.sin(angle) * dist - 25;
+          const rot = Math.round((Math.random() - 0.5) * 90) + 'deg';
+          el.style.left = x + 'px';
+          el.style.top = y + 'px';
+          el.style.setProperty('--dx', dx + 'px');
+          el.style.setProperty('--dy', dy + 'px');
+          el.style.setProperty('--rot', rot);
+          fxLayer.appendChild(el);
+          setTimeout(() => {
+            if (el.parentNode) el.parentNode.removeChild(el);
+          }, 960);
+        }
+      }
+
+      // --- Highlight Hint Ingredients (2 Ingredients + 3rd is ❓) ---
+      function showCravingHint() {
+        ensureAudio();
+        playTone(587.33, 880, 0.18, 'triangle', 0.18, 0);
+        const rec = getCurrentCravingRecipe();
+        ingredientBtns.forEach(btn => btn.classList.remove('hint-glow'));
+
+        const twoHintIds = rec.combo.slice(0, 2);
+        ingredientBtns.forEach(btn => {
+          const id = btn.getAttribute('data-id');
+          if (twoHintIds.includes(id)) {
+            btn.classList.add('hint-glow');
+          }
+        });
+
+        const firstTwoText = twoHintIds.map(id => INGREDIENTS[id].emoji + INGREDIENTS[id].name).join(' ＋ ');
+        shelfInstruction.textContent = `💡 ヒント：【${rec.name}】は ${firstTwoText} ＋ ❓（あと1つは なあに？）`;
+
+        setTimeout(() => {
+          ingredientBtns.forEach(btn => btn.classList.remove('hint-glow'));
+        }, 4000);
+      }
+
+      // --- UI Sync ---
+      function updateUI() {
+        const animalData = ANIMALS[state.currentAnimal];
+        animalEmoji.textContent = animalData.emoji;
+
+        scoreCountEl.textContent = String(state.score);
+        const discoveredCount = Object.keys(state.discoveredRecipes).length;
+        recipeCountText.textContent = String(discoveredCount);
+        modalRecipeProgress.textContent = `${discoveredCount}/${RECIPES.length}`;
+        chefRankBadge.textContent = getChefRank(state.score, discoveredCount);
+
+        animalSelector.querySelectorAll('.animal-tab').forEach(tab => {
+          const k = tab.getAttribute('data-animal');
+          tab.setAttribute('data-lv', String(state.animalCounts[k] || 0));
+        });
+
+        const cravingRecipe = getCurrentCravingRecipe();
+        cravingText.textContent = `🍴 リクエスト: ${cravingRecipe.emoji}${cravingRecipe.name}`;
+
+        potContainer.classList.toggle('fever-mode', isFeverTurn());
+
+        for (let i = 0; i < 3; i++) {
+          const item = state.potIngredients[i];
+          if (item) {
+            slotEls[i].textContent = item.emoji;
+            slotEls[i].classList.add('filled');
+          } else {
+            slotEls[i].textContent = '';
+            slotEls[i].classList.remove('filled');
+          }
+        }
+
+        const totalChosen = state.potIngredients.length + state.inFlightCount;
+        const remaining = Math.max(0, 3 - totalChosen);
+
+        if (state.phase === 'SELECTING') {
+          potContainer.style.display = 'flex';
+          potContainer.classList.remove('ready-to-cook');
+          dishWrapper.classList.remove('visible');
+          potActionHint.textContent = remaining > 0
+            ? `たべものを あと ${remaining}つ いれてね！`
+            : 'おなべに はいっているよ…';
+          shelfInstruction.textContent = `👇 たべものを タップして おなべに いれよう！（あと ${remaining}つ）`;
+          speechBubble.textContent = animalData.hungryMsg;
+          ingredientBtns.forEach(btn => btn.classList.toggle('disabled', totalChosen >= 3));
+        } else if (state.phase === 'READY_TO_COOK') {
+          potContainer.style.display = 'flex';
+          potContainer.classList.add('ready-to-cook');
+          dishWrapper.classList.remove('visible');
+          potActionHint.textContent = '👆 ゆれている おなべを タップしてね！';
+          shelfInstruction.textContent = '✨ おなべを タップして りょうりを つくろう！ ✨';
+          speechBubble.textContent = 'いいにおいが してきた〜！';
+          ingredientBtns.forEach(btn => btn.classList.add('disabled'));
+        } else if (state.phase === 'COOKED') {
+          potContainer.classList.remove('ready-to-cook');
+          potContainer.style.display = 'none';
+          dishWrapper.classList.add('visible');
+          shelfInstruction.textContent = '👆 できた りょうりを どうぶつさんの おくちへ スワイプしよう！';
+          speechBubble.textContent = animalData.readyMsg;
+          ingredientBtns.forEach(btn => btn.classList.add('disabled'));
+        } else if (state.phase === 'FEEDING') {
+          ingredientBtns.forEach(btn => btn.classList.add('disabled'));
+        }
+      }
+
+      // --- Step 1: Tap Ingredient -> Fly to Pot ---
+      function handleIngredientTap(btn) {
+        ensureAudio();
+        const totalChosen = state.potIngredients.length + state.inFlightCount;
+        if (state.phase !== 'SELECTING' || totalChosen >= 3) return;
+
+        const id = btn.getAttribute('data-id');
+        const emoji = btn.getAttribute('data-emoji');
+        const name = btn.getAttribute('data-name');
+
+        btn.classList.remove('hint-glow');
+        state.inFlightCount++;
+        sfxThrow();
+        updateUI();
+
+        const btnRect = btn.getBoundingClientRect();
+        const potRect = potContainer.getBoundingClientRect();
+
+        const startX = btnRect.left + btnRect.width / 2;
+        const startY = btnRect.top + btnRect.height / 2;
+        const endX = potRect.left + potRect.width / 2;
+        const endY = potRect.top + potRect.height * 0.42;
+
+        const flyer = document.createElement('div');
+        flyer.className = 'flying-item';
+        flyer.textContent = emoji;
+        flyer.style.left = startX + 'px';
+        flyer.style.top = startY + 'px';
+        fxLayer.appendChild(flyer);
+
+        const duration = 430;
+        const startTime = performance.now();
+
+        function animateArc(now) {
+          const t = Math.min(1, (now - startTime) / duration);
+          const ease = 1 - Math.pow(1 - t, 2);
+          const curX = startX + (endX - startX) * ease;
+          const arcLift = Math.sin(t * Math.PI) * 100;
+          const curY = startY + (endY - startY) * ease - arcLift;
+          const scale = 1 + Math.sin(t * Math.PI) * 0.32 - t * 0.2;
+          const rot = t * 360;
+
+          flyer.style.left = curX + 'px';
+          flyer.style.top = curY + 'px';
+          flyer.style.transform = `translate(-50%, -50%) scale(${scale}) rotate(${rot}deg)`;
+
+          if (t < 1) {
+            requestAnimationFrame(animateArc);
+          } else {
+            if (flyer.parentNode) flyer.parentNode.removeChild(flyer);
+            state.inFlightCount = Math.max(0, state.inFlightCount - 1);
+            state.potIngredients.push({ id, emoji, name });
+
+            potContainer.classList.remove('hit-bounce');
+            void potContainer.offsetWidth;
+            potContainer.classList.add('hit-bounce');
+            sfxSplash(state.potIngredients.length);
+            spawnParticles(endX, endY, ['💧', '✨', '💨'], 6);
+
+            if (state.potIngredients.length >= 3) {
+              state.phase = 'READY_TO_COOK';
+              sfxPotReady();
+            }
+            updateUI();
+          }
+        }
+
+        requestAnimationFrame(animateArc);
+      }
+
+      // Allow removing an ingredient from a slot before cooking
+      slotEls.forEach((slotEl, index) => {
+        slotEl.addEventListener('click', () => {
+          if (state.phase !== 'SELECTING' && state.phase !== 'READY_TO_COOK') return;
+          if (!state.potIngredients[index]) return;
+          ensureAudio();
+          playTone(440, 300, 0.12, 'sine', 0.16, 0);
+          state.potIngredients.splice(index, 1);
+          state.phase = 'SELECTING';
+          updateUI();
+        });
+      });
+
+      // --- Step 2: Tap Shaking Pot -> POP! Dish Appears ---
+      function handlePotTap() {
+        ensureAudio();
+        if (state.phase !== 'READY_TO_COOK') return;
+
+        state.phase = 'COOKED';
+        const chosenIds = state.potIngredients.map(i => i.id);
+        const dish = resolveRecipe(chosenIds);
+        state.currentDish = dish;
+
+        const isNewDiscovery = !state.discoveredRecipes[dish.id];
+        state.discoveredRecipes[dish.id] = (state.discoveredRecipes[dish.id] || 0) + 1;
+        saveGameData();
+
+        const isCravingMatch = (dish.id === state.currentCravingId);
+
+        dishEmoji.textContent = dish.emoji;
+        dishNameLabel.textContent = dish.name;
+        newRecipeBadge.style.display = isNewDiscovery ? 'inline-block' : 'none';
+        favMatchBadge.style.display = isCravingMatch ? 'inline-block' : 'none';
+
+        state.dragCurrentX = 0;
+        state.dragCurrentY = 0;
+        draggableDish.style.transform = 'translate3d(0px, 0px, 0px)';
+
+        sfxCookPop(isNewDiscovery);
+        const potRect = potContainer.getBoundingClientRect();
+        const centerX = potRect.left + potRect.width / 2;
+        const centerY = potRect.top + potRect.height / 2;
+        spawnParticles(centerX, centerY, ['✨', '🌟', '🎉', '💨', '❤️'], isNewDiscovery ? 20 : 14);
+
+        popBurst.textContent = isNewDiscovery ? 'ポンッ！🆕新レシピ！' : 'ポンッ！✨';
+        popBurst.classList.remove('animate');
+        void popBurst.offsetWidth;
+        popBurst.classList.add('animate');
+
+        updateUI();
+      }
+
+      // --- Step 3: Drag / Swipe Dish to Animal Mouth ---
+      function isOverAnimalMouth(clientX, clientY) {
+        const animalRect = animalCharacter.getBoundingClientRect();
+        const animalCenterX = animalRect.left + animalRect.width / 2;
+        const animalCenterY = animalRect.top + animalRect.height / 2;
+        const dist = Math.hypot(clientX - animalCenterX, clientY - animalCenterY);
+        const hitRadius = Math.max(animalRect.width, animalRect.height) * 0.85;
+        return dist <= hitRadius;
+      }
+
+      function startDishDrag(clientX, clientY) {
+        if (state.phase !== 'COOKED') return;
+        ensureAudio();
+        state.isDragging = true;
+        state.dragOffsetX = clientX - state.dragCurrentX;
+        state.dragOffsetY = clientY - state.dragCurrentY;
+
+        draggableDish.classList.add('dragging');
+        animalCharacter.classList.add('expecting');
+        speechBubble.textContent = ANIMALS[state.currentAnimal].openMsg;
+      }
+
+      function moveDishDrag(clientX, clientY) {
+        if (!state.isDragging || state.phase !== 'COOKED') return;
+        state.dragCurrentX = clientX - state.dragOffsetX;
+        state.dragCurrentY = clientY - state.dragOffsetY;
+
+        draggableDish.style.transform = `translate3d(${state.dragCurrentX}px, ${state.dragCurrentY}px, 0px) scale(1.08)`;
+
+        const dishRect = draggableDish.getBoundingClientRect();
+        const dishCenterX = dishRect.left + dishRect.width / 2;
+        const dishCenterY = dishRect.top + dishRect.height / 2;
+
+        if (isOverAnimalMouth(dishCenterX, dishCenterY)) {
+          animalCharacter.classList.add('mouth-near');
+          completeFeeding();
+        } else {
+          animalCharacter.classList.remove('mouth-near');
+        }
+      }
+
+      function endDishDrag() {
+        if (!state.isDragging) return;
+        state.isDragging = false;
+        draggableDish.classList.remove('dragging');
+        animalCharacter.classList.remove('expecting', 'mouth-near');
+
+        if (state.phase !== 'COOKED') return;
+
+        const dishRect = draggableDish.getBoundingClientRect();
+        const dishCenterX = dishRect.left + dishRect.width / 2;
+        const dishCenterY = dishRect.top + dishRect.height / 2;
+
+        if (isOverAnimalMouth(dishCenterX, dishCenterY) || state.dragCurrentY < -100) {
+          completeFeeding();
+        } else {
+          state.dragCurrentX = 0;
+          state.dragCurrentY = 0;
+          draggableDish.style.transition = 'transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1)';
+          draggableDish.style.transform = 'translate3d(0px, 0px, 0px)';
+          setTimeout(() => {
+            draggableDish.style.transition = '';
+          }, 290);
+          speechBubble.textContent = ANIMALS[state.currentAnimal].readyMsg;
+        }
+      }
+
+      function completeFeeding() {
+        if (state.phase === 'FEEDING') return;
+        state.isDragging = false;
+        state.phase = 'FEEDING';
+
+        draggableDish.classList.remove('dragging');
+        animalCharacter.classList.remove('expecting', 'mouth-near');
+        dishWrapper.classList.remove('visible');
+
+        const isCravingMatch = state.currentDish && (state.currentDish.id === state.currentCravingId);
+        const feverBonus = isFeverTurn() ? 2 : 1;
+        const gainedStars = (isCravingMatch ? 2 : 1) * feverBonus;
+
+        state.score += gainedStars;
+        state.animalCounts[state.currentAnimal] = (state.animalCounts[state.currentAnimal] || 0) + 1;
+        saveGameData();
+
+        scoreStarEl.classList.add('bump');
+        setTimeout(() => scoreStarEl.classList.remove('bump'), 360);
+
+        const animalData = ANIMALS[state.currentAnimal];
+        if (isCravingMatch) {
+          speechBubble.textContent = `💖 ピタリ賞！だいこうぶつ ありがとう！(⭐+${gainedStars})`;
+          shelfInstruction.textContent = `🎊 だいせいこう！${animalData.name}の リクエストに ピッタリ！ 🎊`;
+        } else {
+          speechBubble.textContent = animalData.happyMsg;
+          shelfInstruction.textContent = `🎉 やったね！${animalData.name}が よろこんでいるよ！ 🎉`;
+        }
+
+        sfxHappyEat(isCravingMatch);
+
+        const animalRect = animalCharacter.getBoundingClientRect();
+        const centerX = animalRect.left + animalRect.width / 2;
+        const centerY = animalRect.top + animalRect.height / 2;
+        spawnParticles(centerX, centerY, ['💕', '✨', '🎵', '🌟', '💖', '😋'], isCravingMatch ? 22 : 15);
+
+        animalCharacter.classList.add('chewing');
+        setTimeout(() => {
+          animalCharacter.classList.remove('chewing');
+          animalCharacter.classList.add('happy');
+          spawnParticles(centerX, centerY - 20, ['💖', '🎉', '⭐', '🎵'], 12);
+        }, 650);
+
+        setTimeout(() => {
+          animalCharacter.classList.remove('happy');
+          const idx = ANIMAL_KEYS.indexOf(state.currentAnimal);
+          const nextAnimal = ANIMAL_KEYS[(idx + 1) % ANIMAL_KEYS.length];
+          selectAnimal(nextAnimal);
+          resetCookingRound();
+        }, 2300);
+      }
+
+      function resetCookingRound() {
+        state.phase = 'SELECTING';
+        state.potIngredients = [];
+        state.inFlightCount = 0;
+        state.currentDish = null;
+        state.isDragging = false;
+        state.dragCurrentX = 0;
+        state.dragCurrentY = 0;
+        draggableDish.style.transform = 'translate3d(0px, 0px, 0px)';
+        animalCharacter.classList.remove('expecting', 'mouth-near', 'chewing', 'happy');
+        ingredientBtns.forEach(btn => btn.classList.remove('hint-glow'));
+        updateUI();
+      }
+
+      function selectAnimal(animalKey) {
+        if (!ANIMALS[animalKey]) return;
+        state.currentAnimal = animalKey;
+        pickNewCravingForAnimal(animalKey);
+        const tabs = animalSelector.querySelectorAll('.animal-tab');
+        tabs.forEach(tab => {
+          tab.classList.toggle('active', tab.getAttribute('data-animal') === animalKey);
+        });
+        updateUI();
+      }
+
+      // --- Recipe Book Modal Rendering (2 Hint Ingredients + ❓ for undiscovered, NO auto-cook button) ---
+      function renderRecipeBook() {
+        recipeGrid.innerHTML = '';
+        RECIPES.forEach((r, idx) => {
+          const count = state.discoveredRecipes[r.id] || 0;
+          const isDiscovered = count > 0;
+          const card = document.createElement('div');
+          card.className = 'recipe-card ' + (isDiscovered ? 'discovered' : 'undiscovered');
+
+          const twoIds = r.combo.slice(0, 2);
+          const formulaIcons = isDiscovered
+            ? r.combo.map(id => INGREDIENTS[id].emoji).join('＋')
+            : twoIds.map(id => INGREDIENTS[id].emoji).join('＋') + '＋❓';
+          const formulaNames = isDiscovered
+            ? r.combo.map(id => INGREDIENTS[id].name).join('・')
+            : twoIds.map(id => INGREDIENTS[id].name).join('・') + '・❓';
+
+          const leftDiv = document.createElement('div');
+          leftDiv.className = 'recipe-left';
+
+          const iconDiv = document.createElement('div');
+          iconDiv.className = 'recipe-icon';
+          iconDiv.textContent = isDiscovered ? r.emoji : '？';
+
+          const infoDiv = document.createElement('div');
+          infoDiv.className = 'recipe-info';
+
+          const titleDiv = document.createElement('div');
+          titleDiv.className = 'recipe-title';
+          titleDiv.textContent = isDiscovered ? `${idx + 1}. ${r.name}` : `${idx + 1}. ？？？？？`;
+
+          const formulaDiv = document.createElement('div');
+          formulaDiv.className = 'recipe-ingredients-formula';
+          formulaDiv.textContent = formulaIcons;
+          formulaDiv.title = formulaNames;
+
+          const countDiv = document.createElement('div');
+          countDiv.className = 'recipe-count-tag';
+          countDiv.textContent = isDiscovered
+            ? `つくったかず: ${count}かい（${formulaNames}）`
+            : `ヒント: ${formulaNames}`;
+
+          infoDiv.appendChild(titleDiv);
+          infoDiv.appendChild(formulaDiv);
+          infoDiv.appendChild(countDiv);
+
+          leftDiv.appendChild(iconDiv);
+          leftDiv.appendChild(infoDiv);
+
+          card.appendChild(leftDiv);
+          recipeGrid.appendChild(card);
+        });
+      }
+
+      // --- Theme & Save Settings Modal ---
+      function renderSettingsModal() {
+        const btns = themeGrid.querySelectorAll('.theme-btn');
+        btns.forEach(btn => {
+          const themeId = btn.getAttribute('data-theme-id');
+          const req = parseInt(btn.getAttribute('data-req') || '0', 10);
+          const unlocked = state.score >= req;
+          btn.classList.toggle('locked', !unlocked);
+          btn.classList.toggle('active', state.theme === themeId);
+          const statusSpan = btn.querySelector('.theme-status');
+          if (statusSpan) {
+            statusSpan.textContent = unlocked ? (state.theme === themeId ? '✨使用中' : 'えらぶ') : `🔒あと${req - state.score}さら`;
+          }
+        });
+      }
+
+      // --- Fullscreen & True Double-Tap (<= 350ms) Exit Helpers ---
+      let lastFsTapTime = 0;
+      const DOUBLE_TAP_MAX_MS = 350;
+
+      function isFullscreenActive() {
+        return !!(document.fullscreenElement || document.webkitFullscreenElement);
+      }
+
+      function syncFullscreenUI() {
+        const active = isFullscreenActive();
+        lastFsTapTime = 0;
+        fsIcon.textContent = active ? '🔳' : '🔲';
+        fsLabel.textContent = active ? 'もとにもどす（ダブルタップ）' : 'ぜんがめん';
+      }
+
+      function enterFullscreen() {
+        const el = document.documentElement;
+        try {
+          if (el.requestFullscreen) {
+            el.requestFullscreen().catch(() => {});
+          } else if (el.webkitRequestFullscreen) {
+            el.webkitRequestFullscreen();
+          }
+        } catch (e) {}
+      }
+
+      function exitFullscreen() {
+        try {
+          if (document.exitFullscreen) {
+            document.exitFullscreen().catch(() => {});
+          } else if (document.webkitExitFullscreen) {
+            document.webkitExitFullscreen();
+          }
+        } catch (e) {}
+      }
+
+      document.addEventListener('fullscreenchange', syncFullscreenUI);
+      document.addEventListener('webkitfullscreenchange', syncFullscreenUI);
+
+      fullscreenBtn.addEventListener('click', () => {
+        ensureAudio();
+        if (!isFullscreenActive()) {
+          lastFsTapTime = 0;
+          playTone(523.25, 783.99, 0.14, 'sine', 0.16, 0);
+          enterFullscreen();
+          return;
+        }
+
+        // True double-tap check: only exit if 2nd tap occurs within 350ms ("トントン")
+        const now = performance.now();
+        const delta = now - lastFsTapTime;
+        if (lastFsTapTime > 0 && delta <= DOUBLE_TAP_MAX_MS) {
+          lastFsTapTime = 0;
+          playTone(783.99, 523.25, 0.15, 'sine', 0.18, 0);
+          exitFullscreen();
+        } else {
+          lastFsTapTime = now;
+        }
+      });
+
+      // --- Event Listeners ---
+      ingredientBtns.forEach(btn => {
+        btn.addEventListener('click', () => handleIngredientTap(btn));
+      });
+
+      potContainer.addEventListener('click', handlePotTap);
+      hintBtn.addEventListener('click', showCravingHint);
+
+      // Touch + Mouse Drag for Dish
+      draggableDish.addEventListener('touchstart', (e) => {
+        if (e.touches.length > 0) {
+          e.preventDefault();
+          startDishDrag(e.touches[0].clientX, e.touches[0].clientY);
+        }
+      }, { passive: false });
+
+      window.addEventListener('touchmove', (e) => {
+        if (!state.isDragging) return;
+        if (e.touches.length > 0) {
+          e.preventDefault();
+          moveDishDrag(e.touches[0].clientX, e.touches[0].clientY);
+        }
+      }, { passive: false });
+
+      window.addEventListener('touchend', () => {
+        if (state.isDragging) endDishDrag();
+      });
+
+      window.addEventListener('touchcancel', () => {
+        if (state.isDragging) endDishDrag();
+      });
+
+      draggableDish.addEventListener('mousedown', (e) => {
+        e.preventDefault();
+        startDishDrag(e.clientX, e.clientY);
+      });
+
+      window.addEventListener('mousemove', (e) => {
+        if (!state.isDragging) return;
+        e.preventDefault();
+        moveDishDrag(e.clientX, e.clientY);
+      });
+
+      window.addEventListener('mouseup', () => {
+        if (state.isDragging) endDishDrag();
+      });
+
+      // Animal Selector Tabs
+      animalSelector.querySelectorAll('.animal-tab').forEach(tab => {
+        tab.addEventListener('click', () => {
+          ensureAudio();
+          const key = tab.getAttribute('data-animal');
+          selectAnimal(key);
+          playTone(440, 587.33, 0.12, 'sine', 0.15, 0);
+        });
+      });
+
+      // Sound Toggle
+      soundToggleBtn.addEventListener('click', () => {
+        state.soundEnabled = !state.soundEnabled;
+        soundIcon.textContent = state.soundEnabled ? '🔊' : '🔇';
+        soundLabel.textContent = state.soundEnabled ? 'おと ON' : 'おと OFF';
+        if (state.soundEnabled) {
+          ensureAudio();
+          playTone(523.25, 659.25, 0.12, 'sine', 0.16, 0);
+        }
+      });
+
+      // Recipe Book Modal
+      recipeBookBtn.addEventListener('click', () => {
+        ensureAudio();
+        playTone(523.25, 659.25, 0.12, 'sine', 0.15, 0);
+        renderRecipeBook();
+        recipeModal.classList.add('open');
+      });
+
+      closeRecipeModalBtn.addEventListener('click', () => {
+        recipeModal.classList.remove('open');
+      });
+
+      // Long-press helper (1.5s) to prevent accidental child taps on parent controls
+      function bindLongPress(el, durationMs, onComplete) {
+        const bar = el.querySelector('.hold-progress');
+        let rafId = null;
+        let startTime = 0;
+        let active = false;
+        let startX = 0;
+        let startY = 0;
+        let ignoreMouseUntil = 0;
+
+        function resetHold() {
+          active = false;
+          if (rafId) {
+            cancelAnimationFrame(rafId);
+            rafId = null;
+          }
+          if (bar) bar.style.width = '0%';
+        }
+
+        function tick(now) {
+          if (!active) return;
+          const progress = Math.min(1, (now - startTime) / durationMs);
+          if (bar) bar.style.width = (progress * 100).toFixed(1) + '%';
+          if (progress >= 1) {
+            resetHold();
+            ensureAudio();
+            playTone(587.33, 880, 0.14, 'sine', 0.16, 0);
+            onComplete();
+          } else {
+            rafId = requestAnimationFrame(tick);
+          }
+        }
+
+        function startHold(x, y) {
+          resetHold();
+          ensureAudio();
+          active = true;
+          startX = x;
+          startY = y;
+          startTime = performance.now();
+          rafId = requestAnimationFrame(tick);
+        }
+
+        el.addEventListener('touchstart', (e) => {
+          if (e.touches.length !== 1) return;
+          ignoreMouseUntil = performance.now() + 800;
+          startHold(e.touches[0].clientX, e.touches[0].clientY);
+        }, { passive: true });
+
+        el.addEventListener('touchmove', (e) => {
+          if (!active || e.touches.length === 0) return;
+          const dx = e.touches[0].clientX - startX;
+          const dy = e.touches[0].clientY - startY;
+          if (Math.hypot(dx, dy) > 18) resetHold();
+        }, { passive: true });
+
+        el.addEventListener('touchend', resetHold);
+        el.addEventListener('touchcancel', resetHold);
+
+        el.addEventListener('mousedown', (e) => {
+          if (e.button !== 0) return;
+          if (performance.now() < ignoreMouseUntil) return;
+          startHold(e.clientX, e.clientY);
+        });
+
+        el.addEventListener('mouseup', resetHold);
+        el.addEventListener('mouseleave', resetHold);
+        el.addEventListener('contextmenu', (e) => e.preventDefault());
+      }
+
+      // Settings & Save Modal (Long-press 1.5s)
+      bindLongPress(settingsBtn, 1500, () => {
+        renderSettingsModal();
+        saveStatusToast.textContent = '✅ 自動セーブ済み';
+        settingsModal.classList.add('open');
+      });
+
+      closeSettingsModalBtn.addEventListener('click', () => {
+        settingsModal.classList.remove('open');
+      });
+
+      themeGrid.querySelectorAll('.theme-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const req = parseInt(btn.getAttribute('data-req') || '0', 10);
+          if (state.score < req) return;
+          const themeId = btn.getAttribute('data-theme-id');
+          state.theme = themeId;
+          document.body.setAttribute('data-theme', themeId);
+          saveGameData();
+          renderSettingsModal();
+          playTone(523.25, 783.99, 0.15, 'triangle', 0.18, 0);
+        });
+      });
+
+
+
+      let clearConfirmStep = false;
+      clearAllDataBtn.addEventListener('click', () => {
+        if (!clearConfirmStep) {
+          clearConfirmStep = true;
+          clearAllDataBtn.textContent = '⚠️ ほんとうに消す？（もういちどタップで初期化）';
+          clearAllDataBtn.style.background = '#ff5e5b';
+          clearAllDataBtn.style.color = '#fff';
+          setTimeout(() => {
+            clearConfirmStep = false;
+            clearAllDataBtn.textContent = 'すべての記録をさいしょからに戻す';
+            clearAllDataBtn.style.background = '';
+            clearAllDataBtn.style.color = '';
+          }, 4000);
+          return;
+        }
+        clearConfirmStep = false;
+        state.score = 0;
+        state.discoveredRecipes = {};
+        state.animalCounts = {};
+        state.theme = 'sunny';
+        document.body.setAttribute('data-theme', 'sunny');
+        saveGameData();
+        renderSettingsModal();
+        resetCookingRound();
+        saveStatusToast.textContent = '🔄 記録をさいしょからに戻しました';
+      });
+
+      // Restaurant Name Modal (Long-press 1.5s)
+      bindLongPress(titleBadgeBtn, 1500, () => {
+        chefNameInput.value = restaurantTitleText.textContent;
+        nameModal.classList.add('open');
+      });
+
+      cancelNameBtn.addEventListener('click', () => {
+        nameModal.classList.remove('open');
+      });
+
+      const openNameFromSettingsBtn = document.getElementById('openNameFromSettingsBtn');
+      openNameFromSettingsBtn.addEventListener('click', () => {
+        settingsModal.classList.remove('open');
+        chefNameInput.value = restaurantTitleText.textContent;
+        nameModal.classList.add('open');
+      });
+
+      saveNameBtn.addEventListener('click', () => {
+        const val = chefNameInput.value.trim() || 'どうぶつレストラン';
+        restaurantTitleText.textContent = val;
+        saveGameData();
+        nameModal.classList.remove('open');
+      });
+
+      // Initialize
+      loadSavedState();
+      pickNewCravingForAnimal(state.currentAnimal);
+      syncFullscreenUI();
+      updateUI();
+    })();
+  </script>
+</body>
+</html>
